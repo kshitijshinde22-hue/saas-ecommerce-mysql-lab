@@ -1,16 +1,16 @@
-# SaaS E-Commerce MySQL Engineering Lab
+# SaaS E-Commerce MySQL Lab
 
-Enterprise-style multi-tenant SaaS e-commerce database designed to practice schema normalization, analytical SQL queries, indexing, transactions, and database automation.
+Multi-tenant e-commerce database built in MySQL to practice schema design, joins, aggregations, indexing, and stored procedures.
 
-## Database Architecture
-- `users` — Customers, merchants, and platform admins
-- `stores` — Multi-tenant merchant storefronts and subscription tiers
-- `products` — Store-specific product catalogs and inventory tracking
-- `orders` & `order_items` — Normalized order headers and line-item breakdowns
-- `payments` — Payment methods and transaction statuses
+## Tables
+- `users`: Customers, store owners, and admins
+- `stores`: Merchant storefronts linked to owners
+- `products`: Store-level product catalog and stock counts
+- `orders` & `order_items`: Customer orders and individual line items
+- `payments`: Transaction status and payment method logs
 
-## Project Progress (30% Complete)
-- [x] `01_schema/` — Core normalized relational schema (`users`, `stores`, `products`, `orders`, `order_items`, `payments`)
-- [x] `02_seed_data/` — Sample merchant, product, order, and payment records
-- [ ] `03_business_queries/` — Multi-table JOINs, revenue aggregations, window functions, and CTEs
-- [ ] `04_performance_and_automation/` — Composite indexing, `EXPLAIN` benchmarks, stored procedures, and triggers
+## Folders
+- `01_schema/` - Database and table definitions
+- `02_seed_data/` - Sample records for testing queries
+- `03_business_queries/` - Joins, revenue reports, and analytics queries
+- `04_performance_and_automation/` - Indexes, views, procedures, and triggers
